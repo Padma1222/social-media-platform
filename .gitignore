@@ -1,0 +1,94 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.settings/
+.project
+.classpath
+
+# Build
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+mvn-wrapper.properties
+
+# Gradle
+.gradle/
+gradle-app.setting
+gradlew
+gradlew.bat
+.gradletasknamecache
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Environment
+.env
+.env.local
+*.pem
+*.key
+*.crt
+secrets/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Cache
+.cache/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Runtime
+*.pid
+*.seed
+*.pid.lock
+temp/
+tmp/
+
+# Custom
+local.properties
+config/local.yml
+config/secrets.yml
